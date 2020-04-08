@@ -13,6 +13,7 @@
 
 ## Conclusions:
 * During the meeting, we discussed the functionality that we want to begin working on now, the functionality that we consider our top priority and want to have completed for this project, and the functionality that we want to implement if we have extra time 
+* Once we decided on the tasks, we allocated who would be assigned to each task
 * The tasks that we decided to begin working on now, as well as the tasks that we consider our top priority will be documented in the kanban board
 * The tasks that we want to implement if we have extra time will be added to the kanban board if more time becomes available
 
@@ -24,8 +25,8 @@ To do soon:
 * Write to and read from topcoder db
 
 Top priority functionality:
-* When a bot is called using "@" with no parameters, monitor messages in channel/thread for bad words and if a bad word is used remove a star
-* Implement "bad words list” with 2 or 3 words in js to test basic functionality 
+* When a bot is called using "@" with no parameters, monitor messages in channel/thread for bad words
+* Implement "bad words list” with 2 or 3 words in js to test basic functionality and if a bad word is used remove a star
 * If @butterfly reward is used in a class discussion thread then any comment >5 words results in a star reaction
 * Reward/punishment notification to student in dm or as a star/x reaction on their post⭐️❌
 
