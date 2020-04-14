@@ -21,7 +21,7 @@ Tasks set to be completed:
 
 Meeting Times set up:
 * 4/13: 11am - 2pm
-* 4/14: 1:30 - 2:30pm
+* 4/14: 1:30 - 4pm
 * 4/15: 4pm - 6pm
 
 Code Review Lab and Articles:
